@@ -1,0 +1,201 @@
+project_id,name,project_type,city,state,budget,planned_start,planned_end,actual_start,actual_end,status
+1,Commercial project 001 - Porto Alegre,commercial,Porto Alegre,RS,10885495.91,2023-04-14,2024-04-21,2023-04-23,2024-06-19,completed
+2,Infrastructure project 002 - São Paulo,infrastructure,São Paulo,SP,12125608.11,2023-03-26,2024-05-26,2023-03-26,2024-06-28,completed
+3,Renovation project 003 - Porto Alegre,renovation,Porto Alegre,RS,2389900.22,2022-12-15,2023-05-26,2023-01-08,2023-06-21,completed
+4,Infrastructure project 004 - Olinda,infrastructure,Olinda,PE,14536777.08,2024-11-27,2026-02-19,2024-11-27,2026-07-19,completed
+5,Commercial project 005 - Salvador,commercial,Salvador,BA,7106546.56,2022-07-17,2023-11-12,2022-08-04,2024-02-09,completed
+6,Industrial project 006 - Jaboatão dos Guararapes,industrial,Jaboatão dos Guararapes,PE,10342442.78,2023-03-23,2024-12-19,2023-03-23,2025-08-07,completed
+7,Commercial project 007 - Olinda,commercial,Olinda,PE,3613431.21,2023-07-09,2024-09-03,2023-07-12,2024-10-20,completed
+8,Residential project 008 - Belo Horizonte,residential,Belo Horizonte,MG,4271808.48,2023-12-16,2024-12-23,2023-12-22,2025-02-28,completed
+9,Commercial project 009 - Curitiba,commercial,Curitiba,PR,5993479.32,2022-05-15,2023-03-22,2022-05-15,2023-06-13,completed
+10,Commercial project 010 - Curitiba,commercial,Curitiba,PR,3433088.24,2024-02-07,2025-05-14,2024-02-22,2025-09-11,completed
+11,Residential project 011 - Curitiba,residential,Curitiba,PR,1779546.16,2021-03-12,2022-03-24,2021-03-25,2022-04-10,completed
+12,Industrial project 012 - Porto Alegre,industrial,Porto Alegre,RS,25998530.74,2025-06-03,2027-03-20,2025-06-08,,in_progress
+13,Renovation project 013 - Salvador,renovation,Salvador,BA,868318.39,2026-10-19,2027-02-05,2026-10-29,,in_progress
+14,Renovation project 014 - Fortaleza,renovation,Fortaleza,CE,1592138.43,2023-01-09,2023-09-21,2023-01-24,2023-12-15,completed
+15,Industrial project 015 - Fortaleza,industrial,Fortaleza,CE,26059693.46,2025-01-21,2026-09-25,2025-01-26,,in_progress
+16,Industrial project 016 - Porto Alegre,industrial,Porto Alegre,RS,15845318.25,2025-09-17,2027-01-26,2025-09-17,,in_progress
+17,Residential project 017 - Belo Horizonte,residential,Belo Horizonte,MG,4006221.93,2026-03-30,2027-04-04,2026-04-06,,in_progress
+18,Residential project 018 - Recife,residential,Recife,PE,3335100.17,2023-04-18,2024-05-31,2023-04-28,2024-06-24,completed
+19,Residential project 019 - São Paulo,residential,São Paulo,SP,8690534.29,2021-03-11,2022-09-23,2021-04-04,2023-05-11,completed
+20,Industrial project 020 - Fortaleza,industrial,Fortaleza,CE,10255311.61,2021-09-13,2023-03-02,2021-09-23,2023-03-13,completed
+21,Renovation project 021 - Salvador,renovation,Salvador,BA,2077861.37,2025-11-27,2026-07-17,2025-12-10,2026-09-14,completed
+22,Renovation project 022 - Caruaru,renovation,Caruaru,PE,788414.31,2024-02-12,2024-07-30,2024-02-12,2024-09-09,completed
+23,Infrastructure project 023 - Belo Horizonte,infrastructure,Belo Horizonte,MG,9503027.74,2023-11-27,2026-01-12,2023-12-01,2026-01-28,completed
+24,Infrastructure project 024 - Salvador,infrastructure,Salvador,BA,44998498.08,2025-10-28,2028-05-24,2025-11-13,,in_progress
+25,Renovation project 025 - Olinda,renovation,Olinda,PE,1303645.91,2026-08-28,2027-01-08,2026-08-30,,in_progress
+26,Residential project 026 - Recife,residential,Recife,PE,7028488.97,2027-02-06,2027-12-07,,,planned
+27,Commercial project 027 - Curitiba,commercial,Curitiba,PR,12501760.19,2025-01-03,2026-06-28,2025-01-03,2026-08-18,completed
+28,Infrastructure project 028 - Salvador,infrastructure,Salvador,BA,33388336.81,2024-07-19,2026-06-11,2024-08-01,2026-10-30,completed
+29,Commercial project 029 - Recife,commercial,Recife,PE,4474856.74,2024-08-20,2025-07-27,2024-08-20,2025-08-29,completed
+30,Renovation project 030 - Porto Alegre,renovation,Porto Alegre,RS,1196606.48,2027-01-17,2027-07-13,,,planned
+31,Renovation project 031 - Belo Horizonte,renovation,Belo Horizonte,MG,1010526.95,2024-02-05,2024-06-20,2024-02-14,2024-08-13,completed
+32,Residential project 032 - Jaboatão dos Guararapes,residential,Jaboatão dos Guararapes,PE,1979486.13,2021-03-31,2022-01-05,2021-04-17,2022-01-28,completed
+33,Infrastructure project 033 - Caruaru,infrastructure,Caruaru,PE,30877270.62,2026-12-12,2029-04-01,,,planned
+34,Renovation project 034 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,1771331.04,2022-02-23,2022-09-29,2022-02-23,2022-10-12,completed
+35,Infrastructure project 035 - Porto Alegre,infrastructure,Porto Alegre,RS,19901552.16,2023-03-03,2025-04-15,2023-03-03,2025-07-04,completed
+36,Commercial project 036 - Jaboatão dos Guararapes,commercial,Jaboatão dos Guararapes,PE,8226915.99,2026-08-29,2028-01-12,2026-09-07,,in_progress
+37,Renovation project 037 - Olinda,renovation,Olinda,PE,502702.93,2025-08-06,2026-01-28,2025-08-07,2026-02-24,completed
+38,Renovation project 038 - Belo Horizonte,renovation,Belo Horizonte,MG,2956028.63,2022-10-28,2023-06-22,2022-11-01,2023-07-28,completed
+39,Renovation project 039 - Olinda,renovation,Olinda,PE,1207858.29,2021-04-22,2022-01-19,2021-04-22,2022-02-22,completed
+40,Industrial project 040 - São Paulo,industrial,São Paulo,SP,13743502.72,2026-07-03,2027-06-13,2026-07-18,,in_progress
+41,Infrastructure project 041 - Jaboatão dos Guararapes,infrastructure,Jaboatão dos Guararapes,PE,41101764.77,2026-04-26,2028-10-20,2026-04-26,,in_progress
+42,Industrial project 042 - Recife,industrial,Recife,PE,13871542.81,2023-11-20,2024-12-11,2023-11-20,2025-01-03,completed
+43,Industrial project 043 - Curitiba,industrial,Curitiba,PR,14625054.87,2022-05-09,2023-03-23,2022-05-09,2023-05-17,completed
+44,Infrastructure project 044 - Porto Alegre,infrastructure,Porto Alegre,RS,20188106.47,2025-01-02,2026-08-04,2025-01-06,2026-11-03,completed
+45,Commercial project 045 - Caruaru,commercial,Caruaru,PE,4266314.35,2025-04-18,2026-03-13,2025-04-30,2026-04-18,completed
+46,Commercial project 046 - Belo Horizonte,commercial,Belo Horizonte,MG,11938889.57,2021-04-22,2022-09-01,2021-04-26,2022-10-06,completed
+47,Residential project 047 - Belo Horizonte,residential,Belo Horizonte,MG,5789870.72,2022-07-16,2023-05-01,2022-07-22,2023-06-03,completed
+48,Infrastructure project 048 - Porto Alegre,infrastructure,Porto Alegre,RS,11396735.49,2021-11-29,2023-10-06,2021-12-15,2024-01-27,completed
+49,Residential project 049 - Caruaru,residential,Caruaru,PE,5257354.1,2022-06-30,2023-06-04,2022-07-12,2023-06-24,completed
+50,Residential project 050 - Jaboatão dos Guararapes,residential,Jaboatão dos Guararapes,PE,8509895.84,2021-02-27,2021-12-16,2021-03-15,2022-02-20,completed
+51,Residential project 051 - Salvador,residential,Salvador,BA,5454716.01,2023-03-30,2024-01-26,2023-04-17,2024-05-19,completed
+52,Commercial project 052 - Salvador,commercial,Salvador,BA,2585282.03,2021-01-16,2021-12-02,2021-01-22,2022-01-19,completed
+53,Industrial project 053 - Caruaru,industrial,Caruaru,PE,15888822.66,2026-07-20,2028-04-27,2026-07-27,,in_progress
+54,Renovation project 054 - Fortaleza,renovation,Fortaleza,CE,2395675.69,2021-11-29,2022-05-22,2021-12-14,2022-07-29,completed
+55,Residential project 055 - Salvador,residential,Salvador,BA,4781108.9,2027-02-23,2028-03-10,,,planned
+56,Infrastructure project 056 - Olinda,infrastructure,Olinda,PE,23636541.3,2024-07-16,2026-06-19,2024-07-20,2026-07-16,completed
+57,Renovation project 057 - Fortaleza,renovation,Fortaleza,CE,1082276.79,2024-06-28,2025-01-27,2024-07-09,2025-04-07,completed
+58,Infrastructure project 058 - Fortaleza,infrastructure,Fortaleza,CE,14700076.46,2024-04-02,2026-06-24,2024-04-09,2026-10-04,completed
+59,Commercial project 059 - Recife,commercial,Recife,PE,7614162.38,2023-06-20,2024-06-09,2023-06-20,2024-07-26,completed
+60,Commercial project 060 - Recife,commercial,Recife,PE,4172561.71,2021-11-19,2022-09-26,2021-11-19,2022-09-28,completed
+61,Renovation project 061 - Recife,renovation,Recife,PE,1828888.7,2024-09-16,2025-05-10,2024-09-16,2025-05-28,completed
+62,Infrastructure project 062 - Salvador,infrastructure,Salvador,BA,16708489.37,2024-07-15,2026-03-06,2024-07-18,2026-07-09,completed
+63,Infrastructure project 063 - Fortaleza,infrastructure,Fortaleza,CE,50746008.38,2022-03-27,2024-12-01,2022-04-10,2025-06-01,completed
+64,Renovation project 064 - Olinda,renovation,Olinda,PE,1831668.84,2027-02-23,2027-12-09,,,planned
+65,Commercial project 065 - Jaboatão dos Guararapes,commercial,Jaboatão dos Guararapes,PE,23091900.47,2025-05-26,2026-09-12,2025-06-15,,in_progress
+66,Commercial project 066 - Fortaleza,commercial,Fortaleza,CE,9494998.07,2023-07-03,2024-06-11,2023-07-03,2024-09-10,completed
+67,Renovation project 067 - Belo Horizonte,renovation,Belo Horizonte,MG,1323829.9,2026-07-29,2026-11-16,2026-08-08,,in_progress
+68,Commercial project 068 - Recife,commercial,Recife,PE,4474933.23,2024-01-17,2025-05-17,2024-01-17,2025-06-30,completed
+69,Commercial project 069 - Recife,commercial,Recife,PE,6834431.02,2026-05-26,2027-06-29,2026-06-01,,in_progress
+70,Infrastructure project 070 - Curitiba,infrastructure,Curitiba,PR,17193499.7,2022-09-30,2024-06-20,2022-09-30,2024-08-08,completed
+71,Residential project 071 - Olinda,residential,Olinda,PE,5285634.35,2025-08-06,2026-09-30,2025-08-31,,in_progress
+72,Residential project 072 - Porto Alegre,residential,Porto Alegre,RS,2313120.59,2022-02-26,2023-05-25,2022-03-03,2023-09-12,completed
+73,Commercial project 073 - Salvador,commercial,Salvador,BA,9066653.1,2024-04-07,2025-06-19,2024-04-10,2025-08-29,completed
+74,Infrastructure project 074 - Fortaleza,infrastructure,Fortaleza,CE,18059386.88,2025-12-07,2028-01-03,2025-12-26,,in_progress
+75,Residential project 075 - Jaboatão dos Guararapes,residential,Jaboatão dos Guararapes,PE,3051511.93,2024-12-08,2026-03-04,2024-12-15,2026-02-22,completed
+76,Industrial project 076 - Curitiba,industrial,Curitiba,PR,10765811.17,2022-01-28,2023-04-17,2022-01-28,2023-06-12,completed
+77,Residential project 077 - Salvador,residential,Salvador,BA,1916829.16,2023-01-01,2023-12-04,2023-01-08,2023-07-24,cancelled
+78,Renovation project 078 - Caruaru,renovation,Caruaru,PE,767482.9,2023-06-30,2023-11-29,2023-07-13,2023-12-23,completed
+79,Renovation project 079 - Curitiba,renovation,Curitiba,PR,1177170.99,2023-04-10,2023-09-10,2023-04-27,2023-10-11,completed
+80,Residential project 080 - Caruaru,residential,Caruaru,PE,4537913.28,2021-11-23,2023-01-25,2021-12-03,2023-04-05,completed
+81,Commercial project 081 - Belo Horizonte,commercial,Belo Horizonte,MG,6419864.66,2021-11-26,2023-04-11,2021-11-26,2023-10-23,completed
+82,Residential project 082 - Olinda,residential,Olinda,PE,5146918.16,2026-09-04,2027-06-20,2026-09-29,,in_progress
+83,Residential project 083 - Salvador,residential,Salvador,BA,8921814.62,2021-11-24,2023-01-18,2021-11-24,2023-03-13,completed
+84,Renovation project 084 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,1994677.15,2024-07-03,2025-01-20,2024-07-16,2025-03-19,completed
+85,Commercial project 085 - Jaboatão dos Guararapes,commercial,Jaboatão dos Guararapes,PE,15358116.4,2024-11-02,2026-04-08,2024-11-13,2025-09-18,cancelled
+86,Renovation project 086 - Fortaleza,renovation,Fortaleza,CE,1934838.56,2021-05-01,2021-08-23,2021-05-08,2021-10-07,completed
+87,Residential project 087 - Belo Horizonte,residential,Belo Horizonte,MG,1721259.01,2024-01-15,2024-08-27,2024-02-02,2024-10-13,completed
+88,Residential project 088 - Caruaru,residential,Caruaru,PE,3308273.29,2023-03-01,2024-05-10,2023-03-01,2024-06-06,completed
+89,Residential project 089 - Belo Horizonte,residential,Belo Horizonte,MG,6992563.78,2026-03-12,2027-10-09,2026-04-01,,in_progress
+90,Industrial project 090 - Fortaleza,industrial,Fortaleza,CE,18940388.69,2023-04-09,2024-07-06,2023-04-09,2024-09-04,completed
+91,Renovation project 091 - São Paulo,renovation,São Paulo,SP,1251533.43,2024-12-19,2025-04-12,2025-01-06,2025-06-19,completed
+92,Renovation project 092 - Caruaru,renovation,Caruaru,PE,799098.95,2024-01-01,2024-05-17,2024-01-16,2024-07-10,completed
+93,Commercial project 093 - Olinda,commercial,Olinda,PE,3968521.25,2025-03-26,2026-01-07,2025-03-26,2026-02-03,completed
+94,Commercial project 094 - São Paulo,commercial,São Paulo,SP,6879879.61,2023-05-23,2024-08-13,2023-05-24,2024-11-25,completed
+95,Infrastructure project 095 - Jaboatão dos Guararapes,infrastructure,Jaboatão dos Guararapes,PE,21254685.75,2023-05-02,2024-09-18,2023-05-02,2024-11-26,completed
+96,Commercial project 096 - Fortaleza,commercial,Fortaleza,CE,6611852.61,2023-01-29,2024-06-11,2023-01-29,2024-11-16,completed
+97,Residential project 097 - Recife,residential,Recife,PE,2239271.94,2023-10-09,2025-01-12,2023-11-01,2025-03-02,completed
+98,Commercial project 098 - Fortaleza,commercial,Fortaleza,CE,3559336.66,2025-02-24,2026-04-21,2025-02-24,2026-05-28,completed
+99,Infrastructure project 099 - Belo Horizonte,infrastructure,Belo Horizonte,MG,12529504.69,2022-10-25,2024-11-30,2022-11-10,2025-02-08,completed
+100,Residential project 100 - Curitiba,residential,Curitiba,PR,2893394.96,2024-12-30,2026-04-27,2025-01-09,2026-07-24,completed
+101,Residential project 101 - Recife,residential,Recife,PE,3331477.84,2025-10-16,2026-10-12,2025-10-29,,in_progress
+102,Residential project 102 - Recife,residential,Recife,PE,3155311.0,2026-12-21,2028-05-06,,,planned
+103,Industrial project 103 - Recife,industrial,Recife,PE,40626542.19,2025-11-07,2027-07-27,2025-11-11,,in_progress
+104,Renovation project 104 - Curitiba,renovation,Curitiba,PR,908040.6,2027-01-31,2027-09-16,,,planned
+105,Industrial project 105 - Olinda,industrial,Olinda,PE,23334727.04,2025-03-23,2026-12-01,2025-03-27,,in_progress
+106,Infrastructure project 106 - Olinda,infrastructure,Olinda,PE,27707528.0,2024-04-04,2026-01-12,2024-04-04,2026-11-17,completed
+107,Residential project 107 - Salvador,residential,Salvador,BA,2451247.99,2025-11-30,2026-07-28,2025-12-25,2026-10-01,completed
+108,Renovation project 108 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,1076787.51,2025-01-20,2025-09-06,2025-01-20,2025-09-16,completed
+109,Industrial project 109 - Curitiba,industrial,Curitiba,PR,15985321.99,2025-05-30,2026-06-15,2025-06-11,2026-08-15,completed
+110,Commercial project 110 - Recife,commercial,Recife,PE,9672753.15,2023-12-08,2025-04-18,2023-12-24,2025-09-30,completed
+111,Infrastructure project 111 - Recife,infrastructure,Recife,PE,61205508.53,2023-02-04,2024-10-21,2023-02-14,2025-02-19,completed
+112,Residential project 112 - Caruaru,residential,Caruaru,PE,6293538.18,2026-10-01,2028-04-08,2026-10-12,,in_progress
+113,Commercial project 113 - Curitiba,commercial,Curitiba,PR,7263305.52,2023-11-03,2025-01-25,2023-11-03,2025-03-12,completed
+114,Infrastructure project 114 - Jaboatão dos Guararapes,infrastructure,Jaboatão dos Guararapes,PE,46368257.69,2021-05-03,2022-08-10,2021-05-03,2022-10-03,completed
+115,Commercial project 115 - Curitiba,commercial,Curitiba,PR,2681281.68,2025-03-05,2025-12-11,2025-03-05,2026-01-28,completed
+116,Commercial project 116 - Caruaru,commercial,Caruaru,PE,2700244.9,2025-02-23,2026-02-06,2025-03-09,2026-04-05,completed
+117,Renovation project 117 - Belo Horizonte,renovation,Belo Horizonte,MG,1172756.17,2022-08-25,2023-05-10,2022-08-31,2023-06-11,completed
+118,Renovation project 118 - Porto Alegre,renovation,Porto Alegre,RS,692792.45,2021-08-30,2022-02-16,2021-09-01,2022-02-10,completed
+119,Infrastructure project 119 - São Paulo,infrastructure,São Paulo,SP,42789635.53,2025-11-24,2027-07-08,2025-12-06,,in_progress
+120,Commercial project 120 - Recife,commercial,Recife,PE,2847294.2,2025-10-28,2027-02-28,2025-10-28,,in_progress
+121,Renovation project 121 - Recife,renovation,Recife,PE,2021683.55,2021-11-27,2022-05-27,2021-12-05,2022-04-12,cancelled
+122,Infrastructure project 122 - Recife,infrastructure,Recife,PE,46856291.12,2024-08-23,2026-09-21,2024-09-04,,in_progress
+123,Residential project 123 - Curitiba,residential,Curitiba,PR,6986611.63,2025-12-01,2027-02-24,2025-12-13,,in_progress
+124,Infrastructure project 124 - São Paulo,infrastructure,São Paulo,SP,26897157.12,2026-12-04,2028-06-04,,,planned
+125,Infrastructure project 125 - Belo Horizonte,infrastructure,Belo Horizonte,MG,22218988.97,2024-11-06,2026-07-22,2024-11-06,2026-07-19,completed
+126,Industrial project 126 - Caruaru,industrial,Caruaru,PE,10398021.1,2024-03-19,2025-04-28,2024-03-19,2025-06-18,completed
+127,Residential project 127 - Belo Horizonte,residential,Belo Horizonte,MG,4994002.42,2025-05-10,2026-01-28,2025-05-10,2026-03-17,completed
+128,Renovation project 128 - Porto Alegre,renovation,Porto Alegre,RS,1257949.35,2026-01-31,2026-09-21,2026-01-31,2026-11-10,completed
+129,Commercial project 129 - Caruaru,commercial,Caruaru,PE,8143795.9,2025-08-31,2026-12-01,2025-09-03,,in_progress
+130,Residential project 130 - Porto Alegre,residential,Porto Alegre,RS,2208039.11,2026-09-29,2027-07-08,2026-10-14,,in_progress
+131,Infrastructure project 131 - Recife,infrastructure,Recife,PE,39597975.57,2021-12-19,2023-09-15,2021-12-21,2023-11-22,completed
+132,Industrial project 132 - Curitiba,industrial,Curitiba,PR,31792421.28,2025-10-13,2026-11-13,2025-11-09,,in_progress
+133,Infrastructure project 133 - Fortaleza,infrastructure,Fortaleza,CE,17003900.16,2025-06-15,2027-07-08,2025-06-24,,in_progress
+134,Renovation project 134 - Recife,renovation,Recife,PE,2886358.24,2025-06-12,2025-10-30,2025-06-21,2025-12-19,completed
+135,Residential project 135 - Olinda,residential,Olinda,PE,3257845.43,2021-04-19,2022-08-20,2021-05-02,2022-11-29,completed
+136,Industrial project 136 - Caruaru,industrial,Caruaru,PE,19782949.96,2023-10-07,2024-12-15,2023-10-16,2025-02-05,completed
+137,Industrial project 137 - Recife,industrial,Recife,PE,13761501.74,2026-02-04,2026-12-28,2026-02-04,,in_progress
+138,Commercial project 138 - Curitiba,commercial,Curitiba,PR,10531088.29,2021-09-22,2022-08-08,2021-10-16,2022-10-07,completed
+139,Commercial project 139 - Recife,commercial,Recife,PE,3936862.85,2026-10-25,2028-01-20,2026-11-13,,in_progress
+140,Industrial project 140 - Olinda,industrial,Olinda,PE,12942324.03,2024-11-05,2026-02-08,2024-11-16,2026-01-27,completed
+141,Renovation project 141 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,913787.67,2022-06-28,2023-02-03,2022-07-17,2023-04-27,completed
+142,Residential project 142 - Curitiba,residential,Curitiba,PR,3199047.66,2026-08-14,2027-06-15,2026-08-25,,in_progress
+143,Infrastructure project 143 - São Paulo,infrastructure,São Paulo,SP,33677546.8,2021-12-14,2023-07-16,2021-12-17,2023-11-24,completed
+144,Commercial project 144 - Jaboatão dos Guararapes,commercial,Jaboatão dos Guararapes,PE,8025722.22,2026-10-21,2028-04-13,2026-11-09,,in_progress
+145,Renovation project 145 - Recife,renovation,Recife,PE,1456459.83,2027-01-04,2027-09-07,,,planned
+146,Renovation project 146 - Fortaleza,renovation,Fortaleza,CE,946930.27,2026-01-30,2026-10-23,2026-01-30,,in_progress
+147,Residential project 147 - Porto Alegre,residential,Porto Alegre,RS,3106473.03,2021-12-22,2022-09-20,2022-01-06,2022-10-29,completed
+148,Commercial project 148 - Caruaru,commercial,Caruaru,PE,7205504.74,2024-12-21,2026-03-30,2025-01-03,2026-04-13,completed
+149,Renovation project 149 - Olinda,renovation,Olinda,PE,2159709.53,2025-01-05,2025-04-10,2025-01-05,2025-04-27,completed
+150,Residential project 150 - Porto Alegre,residential,Porto Alegre,RS,3026027.98,2025-01-06,2025-09-17,2025-01-06,2025-10-23,completed
+151,Renovation project 151 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,1583399.17,2022-03-10,2022-11-23,2022-03-17,2023-01-01,completed
+152,Renovation project 152 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,2788083.0,2021-01-14,2021-08-16,2021-01-20,2021-10-18,completed
+153,Residential project 153 - Fortaleza,residential,Fortaleza,CE,2652203.78,2027-02-16,2028-02-13,,,planned
+154,Residential project 154 - Olinda,residential,Olinda,PE,3123840.21,2025-02-14,2026-04-30,2025-03-04,2026-04-26,completed
+155,Commercial project 155 - Jaboatão dos Guararapes,commercial,Jaboatão dos Guararapes,PE,9971634.4,2024-01-10,2025-06-21,2024-01-14,2025-09-05,completed
+156,Infrastructure project 156 - Jaboatão dos Guararapes,infrastructure,Jaboatão dos Guararapes,PE,42818203.92,2023-09-13,2025-12-29,2023-10-08,2026-06-01,completed
+157,Residential project 157 - São Paulo,residential,São Paulo,SP,8330814.81,2022-04-03,2023-04-19,2022-04-15,2023-07-10,completed
+158,Renovation project 158 - Recife,renovation,Recife,PE,1825537.33,2023-06-19,2024-01-07,2023-06-23,2024-01-26,completed
+159,Residential project 159 - São Paulo,residential,São Paulo,SP,1590368.5,2025-07-23,2026-09-07,2025-08-09,,in_progress
+160,Infrastructure project 160 - São Paulo,infrastructure,São Paulo,SP,7478779.88,2021-03-22,2022-04-10,2021-04-17,2022-06-20,completed
+161,Industrial project 161 - Recife,industrial,Recife,PE,11066452.01,2024-05-21,2025-05-04,2024-05-24,2025-06-01,completed
+162,Infrastructure project 162 - Porto Alegre,infrastructure,Porto Alegre,RS,20903324.18,2023-06-02,2025-01-28,2023-06-07,2025-06-05,completed
+163,Industrial project 163 - Salvador,industrial,Salvador,BA,16037161.21,2021-12-28,2023-04-29,2022-01-14,2023-08-14,completed
+164,Industrial project 164 - São Paulo,industrial,São Paulo,SP,8410183.56,2023-05-02,2024-11-16,2023-05-02,2025-03-29,completed
+165,Infrastructure project 165 - Porto Alegre,infrastructure,Porto Alegre,RS,32466319.55,2024-10-07,2027-01-01,2024-10-26,,in_progress
+166,Renovation project 166 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,561149.38,2026-07-09,2026-11-10,2026-07-28,2026-11-26,completed
+167,Residential project 167 - Salvador,residential,Salvador,BA,2468644.22,2024-04-10,2025-02-21,2024-04-10,2025-07-06,completed
+168,Infrastructure project 168 - Jaboatão dos Guararapes,infrastructure,Jaboatão dos Guararapes,PE,12823021.22,2023-06-09,2025-07-23,2023-06-09,2026-01-19,completed
+169,Renovation project 169 - Caruaru,renovation,Caruaru,PE,3306828.09,2023-03-27,2024-02-05,2023-04-03,2024-05-01,completed
+170,Residential project 170 - Curitiba,residential,Curitiba,PR,6584577.33,2027-01-12,2028-03-09,,,planned
+171,Renovation project 171 - Belo Horizonte,renovation,Belo Horizonte,MG,3438629.37,2026-08-17,2027-04-16,2026-08-28,,in_progress
+172,Commercial project 172 - Belo Horizonte,commercial,Belo Horizonte,MG,8121436.57,2021-10-30,2022-12-27,2021-11-20,2023-05-02,completed
+173,Residential project 173 - Porto Alegre,residential,Porto Alegre,RS,5810976.74,2022-09-03,2023-07-15,2022-09-15,2023-08-30,completed
+174,Industrial project 174 - Fortaleza,industrial,Fortaleza,CE,15793496.12,2023-04-18,2024-04-30,2023-05-17,2024-06-05,completed
+175,Industrial project 175 - Belo Horizonte,industrial,Belo Horizonte,MG,17485123.89,2025-12-23,2027-03-14,2026-01-11,,in_progress
+176,Industrial project 176 - Olinda,industrial,Olinda,PE,26759452.66,2025-09-30,2027-05-02,2025-10-05,,in_progress
+177,Renovation project 177 - Jaboatão dos Guararapes,renovation,Jaboatão dos Guararapes,PE,919036.7,2023-01-23,2023-05-06,2023-02-04,2023-05-13,completed
+178,Industrial project 178 - Curitiba,industrial,Curitiba,PR,9683244.4,2026-05-01,2027-05-29,2026-05-01,,in_progress
+179,Industrial project 179 - Curitiba,industrial,Curitiba,PR,11286348.55,2021-04-22,2023-02-15,2021-04-22,2023-02-20,completed
+180,Renovation project 180 - Curitiba,renovation,Curitiba,PR,2484838.42,2023-11-16,2024-10-04,2023-12-01,2024-11-24,completed
+181,Industrial project 181 - Jaboatão dos Guararapes,industrial,Jaboatão dos Guararapes,PE,10726150.67,2025-05-15,2026-03-14,2025-05-22,2026-04-07,completed
+182,Infrastructure project 182 - Salvador,infrastructure,Salvador,BA,20522839.18,2023-07-16,2024-12-16,2023-07-24,2025-02-20,completed
+183,Residential project 183 - Curitiba,residential,Curitiba,PR,4530036.06,2024-09-15,2025-10-01,2024-10-01,2025-11-18,completed
+184,Residential project 184 - Olinda,residential,Olinda,PE,5578406.9,2021-06-14,2022-07-29,2021-07-04,2022-12-09,completed
+185,Renovation project 185 - Recife,renovation,Recife,PE,694792.44,2025-05-29,2026-02-16,2025-06-02,2026-03-30,completed
+186,Commercial project 186 - Fortaleza,commercial,Fortaleza,CE,6022289.29,2024-01-23,2025-03-08,2024-02-27,2025-06-14,completed
+187,Residential project 187 - São Paulo,residential,São Paulo,SP,4057348.81,2023-07-15,2024-09-24,2023-07-18,2025-01-26,completed
+188,Renovation project 188 - Caruaru,renovation,Caruaru,PE,1647775.84,2025-10-29,2026-08-13,2025-10-29,2026-09-23,completed
+189,Residential project 189 - Curitiba,residential,Curitiba,PR,3597851.75,2025-01-03,2026-06-17,2025-01-04,2026-09-11,completed
+190,Industrial project 190 - Salvador,industrial,Salvador,BA,5380244.48,2024-02-20,2025-04-28,2024-02-28,2025-05-09,completed
+191,Residential project 191 - Jaboatão dos Guararapes,residential,Jaboatão dos Guararapes,PE,10077636.46,2022-07-05,2023-05-31,2022-07-28,2023-09-21,completed
+192,Infrastructure project 192 - Curitiba,infrastructure,Curitiba,PR,13232479.77,2024-01-11,2025-05-29,2024-01-11,2025-07-06,completed
+193,Infrastructure project 193 - São Paulo,infrastructure,São Paulo,SP,27355047.41,2021-12-10,2023-10-20,2022-01-01,2024-04-07,completed
+194,Residential project 194 - Jaboatão dos Guararapes,residential,Jaboatão dos Guararapes,PE,2595728.92,2026-09-20,2028-01-24,2026-09-30,,in_progress
+195,Residential project 195 - São Paulo,residential,São Paulo,SP,11039459.5,2022-01-25,2023-07-06,2022-01-29,2023-10-08,completed
+196,Infrastructure project 196 - Olinda,infrastructure,Olinda,PE,63599958.08,2021-12-12,2024-05-23,2021-12-19,2024-09-30,completed
+197,Renovation project 197 - Fortaleza,renovation,Fortaleza,CE,1249743.01,2021-03-25,2021-10-26,2021-04-08,2021-09-09,cancelled
+198,Industrial project 198 - Caruaru,industrial,Caruaru,PE,31344978.1,2024-03-27,2026-01-31,2024-04-16,2026-04-10,completed
+199,Infrastructure project 199 - Recife,infrastructure,Recife,PE,21484582.98,2022-08-31,2023-11-28,2022-09-03,2024-01-07,completed
+200,Residential project 200 - Recife,residential,Recife,PE,3715640.85,2024-02-23,2025-02-22,2024-02-23,2025-03-02,completed

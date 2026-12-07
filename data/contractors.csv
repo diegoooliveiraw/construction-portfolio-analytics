@@ -1,0 +1,31 @@
+contractor_id,name,specialty
+1,Serviços Técnicos Viaduto,general_contractor
+2,Obras e Projetos Cumeeira,general_contractor
+3,Empreendimentos Cumeeira,general_contractor
+4,Empreendimentos Atlântico,general_contractor
+5,Construtora Fundação,general_contractor
+6,Construtora Meridiano,general_contractor
+7,Engenharia Atlântico,general_contractor
+8,Serviços Técnicos Pórtico,general_contractor
+9,Empreendimentos Horizonte,general_contractor
+10,Edificações Nordeste,general_contractor
+11,Construtora Litoral,structural
+12,Construtora Sapata,electrical
+13,Empreendimentos Pórtico,plumbing
+14,Obras e Projetos Litoral,hvac
+15,Empreendimentos Esquadro,finishing
+16,Empreendimentos Meridiano,earthworks
+17,Obras e Projetos Horizonte,structural
+18,Edificações Litoral,electrical
+19,Obras e Projetos Concreta,plumbing
+20,Engenharia Sapata,hvac
+21,Obras e Projetos Travessa,finishing
+22,Edificações Prumo,earthworks
+23,Obras e Projetos Meridiano,structural
+24,Obras e Projetos Viaduto,electrical
+25,Edificações Fundação,plumbing
+26,Serviços Técnicos Prumo,hvac
+27,Serviços Técnicos Alicerce,finishing
+28,Obras e Projetos Sapata,earthworks
+29,Empreendimentos Litoral,structural
+30,Edificações Batente,electrical
